@@ -1,0 +1,133 @@
+.product-slider-section {
+  padding: 60px 0;
+  background: linear-gradient(180deg, #faf8f5 0%, #f5f0e8 100%);
+}
+
+.slider-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 40px;
+  padding: 0 15%;
+}
+
+.slider-title-wrapper {
+  text-align: left;
+}
+
+.section-subtitle {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #c75b39;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.slider-nav-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.swiper-button-prev-custom,
+.swiper-button-next-custom {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: white;
+  border: 2px solid #2d5a4a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #2d5a4a;
+}
+
+.swiper-button-prev-custom:hover,
+.swiper-button-next-custom:hover {
+  background: #2d5a4a;
+  color: white;
+  transform: scale(1.1);
+}
+
+.swiper-button-prev-custom svg,
+.swiper-button-next-custom svg {
+  font-size: 18px;
+}
+
+.slider-container {
+  width: 70%;
+  margin: 0 auto;
+  position: relative;
+}
+
+.product-swiper {
+  padding: 20px 10px 60px 10px;
+}
+
+.product-swiper .swiper-pagination {
+  bottom: 0;
+}
+
+.product-swiper .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background: #ccc;
+  opacity: 1;
+  transition: all 0.3s ease;
+}
+
+.product-swiper .swiper-pagination-bullet-active {
+  background: #2d5a4a;
+  width: 28px;
+  border-radius: 5px;
+}
+
+.product-swiper .swiper-slide {
+  height: auto;
+}
+
+@media (max-width: 1024px) {
+  .slider-header {
+    padding: 0 5%;
+  }
+  
+  .slider-container {
+    width: 85%;
+  }
+  
+  .section-title {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .slider-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 0 4%;
+  }
+  
+  .slider-container {
+    width: 92%;
+  }
+  
+  .section-title {
+    font-size: 24px;
+  }
+  
+  .product-slider-section {
+    padding: 40px 0;
+  }
+}
